@@ -1,100 +1,167 @@
-<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html><html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>APS YOL | Chemistry Practical</title>
-
-<style>
-*{box-sizing:border-box}
-body{
- margin:0;
- font-family:Arial,sans-serif;
- background:#f4f6fa;
- color:#172b4d;
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><title>APS YOL | Practical File Gallery</title><style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
-header{
- background:#102b59;
- color:white;
- padding:22px;
- text-align:center;
- letter-spacing:3px;
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6fa;
+  color: #172b4d;
 }
-.hero{
- background:linear-gradient(135deg,#102b59,#2875ad);
- color:white;
- text-align:center;
- padding:90px 20px;
+
+header {
+  background: #102b59;
+  color: white;
+  padding: 24px;
+  text-align: center;
+  letter-spacing: 3px;
+  font-size: 22px;
+  font-weight: bold;
 }
-.hero h1{font-size:48px;margin:10px}
-.hero p{font-size:17px;color:#d7e8fa}
-section{padding:50px 6%;text-align:center}
-h2{font-size:32px}
-.gallery{
- display:grid;
- grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
- gap:25px;
+
+.hero {
+  background: linear-gradient(135deg, #102b59, #2875ad);
+  color: white;
+  text-align: center;
+  padding: 95px 20px;
 }
-.card{
- background:white;
- padding:15px;
- border-radius:12px;
- box-shadow:0 5px 20px #0001;
+
+.hero p {
+  color: #d7e8fa;
+  margin: 12px;
+  letter-spacing: 2px;
 }
-.card img{
- width:100%;
- height:400px;
- object-fit:contain;
- background:#edf1f6;
- border-radius:8px;
+
+.hero h1 {
+  font-size: clamp(35px, 7vw, 58px);
+  margin: 20px 0;
 }
-.card h3{margin-bottom:5px}
-footer{
- background:#102b59;
- color:white;
- padding:25px;
- text-align:center;
+
+.hero button {
+  background: white;
+  color: #102b59;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 20px;
 }
-</style>
-</head>
 
-<body>
+section {
+  padding: 65px 6%;
+  text-align: center;
+}
 
-<header>APS YOL</header>
+section h2 {
+  font-size: 34px;
+  margin-bottom: 15px;
+}
 
-<div class="hero">
-<p>ARMY PUBLIC SCHOOL YOL</p>
-<h1>Chemistry Practical File</h1>
-<p>Academic Session 2026–2027</p>
-</div>
+.subtitle {
+  color: #68758a;
+  margin-bottom: 40px;
+}
 
-<section>
-<h2>Our Gallery</h2>
-<p>Explore the Chemistry Practical File</p>
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 28px;
+}
 
-<div class="gallery">
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
 
-<div class="card">
-<img src="1000024359.png" alt="Chemistry Cover">
-<h3>Cover Page</h3>
-</div>
+.card:hover {
+  transform: translateY(-7px);
+}
 
-<div class="card">
-<img src="1000024358.png" alt="Certificate">
-<h3>Certificate</h3>
-</div>
+.card img {
+  width: 100%;
+  height: 430px;
+  object-fit: contain;
+  background: #edf1f6;
+  border-radius: 8px;
+}
 
-<div class="card">
-<h3>Third Photograph</h3>
-<p>Coming Soon</p>
-</div>
+.card h3 {
+  margin: 18px 0 8px;
+  color: #102b59;
+}
 
-</div>
-</section>
+.about {
+  background: #e7edf6;
+  line-height: 1.8;
+}
 
-<footer>
-APS YOL | Chemistry Practical File
-</footer>
+.about p {
+  max-width: 650px;
+  margin: auto;
+  color: #59677d;
+}
 
-</body>
+footer {
+  background: #102b59;
+  color: white;
+  padding: 30px;
+  text-align: center;
+  line-height: 2;
+  font-size: 13px;
+}
+
+@media(max-width:600px) {
+  section {
+    padding: 45px 5%;
+  }
+
+  .card img {
+    height: auto;
+    max-height: 550px;
+  }
+
+  .hero {
+    padding: 75px 15px;
+  }
+}
+</style></head><body><header>
+APS YOL
+</header><div class="hero"><p>ARMY PUBLIC SCHOOL YOL</p><h1>Practical File Gallery</h1><p>ACADEMIC SESSION 2026–2027</p><button onclick="document.getElementById('gallery').scrollIntoView({behavior:'smooth'})">
+EXPLORE GALLERY
+</button></div><section id="gallery"><h2>Our Gallery</h2><p class="subtitle">
+Academic Projects & Practical File Collection
+</p><div class="gallery"><div class="card">
+<img src="file_00000000197892088110795170fa5062.png" alt="Chemistry Practical Cover">
+<h3>Chemistry Cover Page</h3>
+</div><div class="card">
+<img src="file_00000000a64492089b395cfc29555839.png" alt="Chemistry Certificate">
+<h3>Chemistry Certificate</h3>
+</div><div class="card">
+<img src="file_00000000e96c92089b6841ddc61b45af.png" alt="Physics Practical Cover">
+<h3>Physics Cover Page</h3>
+</div><div class="card">
+<img src="9d9dc1ba-0d93-4a02-8dea-e51e982fa7bb.jpg" alt="Physics Certificate">
+<h3>Physics Certificate</h3>
+</div></div>
+</section><section class="about"><h2>About This Project</h2><p>
+Welcome to the APS YOL Practical File Gallery.
+This website presents selected academic work
+and practical file photographs for the
+2026–2027 academic session.
+</p></section><footer><strong>ARMY PUBLIC SCHOOL YOL</strong>
+<br>
+Chemistry & Physics Practical File Gallery
+<br>
+Session 2026–2027
+
+</footer></body>
 </html>
